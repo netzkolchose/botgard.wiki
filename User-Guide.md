@@ -353,3 +353,201 @@ Sie können eine einzelne Gattung löschen, indem sie auf den entsprechenden Lö
 
 Sie können auch mehrere Gattungen löschen, indem Sie am linken Rand der Tabelle bei den entsprechenden Gattungen ein
 Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Arten löschen" auswählen und ausführen.
+
+# Individuen
+
+![Individuen Menü](./images/image2018-6-7_21-17-10.png "Individuen Menü")
+
+Von diesen Menüpunkten aus, können Sie die Individuen und Samen Ihrer Sammlung verwalten. Weiterhin können Sie Daten
+über die Standorte der Individuen in den Oberabteilungen (Revieren) und Unterabteilungen (Abteilungen) Ihrer Anlage
+verwalten. Wenn Sie neben den Untermenüpunkten auf "Hinzufügen" klicken, können Sie der Datenbank neue Entitäten
+hinzufügen. Wenn Sie auf "Bearbeiten" klicken, können Sie bereits vorhandene Entitäten bearbeiten.
+
+## Individuen Tabelle
+
+![Individuen Menü](./images/image2018-6-7_15-43-40.png "Individuen Shortcut")
+
+Sie gelangen zur Individuentabelle, indem Sie entweder im Shortcut-Menü oder im "Individuen und Standorte" Untermenü
+auf "Individuen" klicken.
+
+### Die Individuentabelle filtern
+
+![Individuen Menü](./images/image2018-6-7_21-20-40.png "Individuen Tabelle filtern")
+
+Wenn Sie Werte in der obersten Zeile der Tabelle eingeben, können Sie die Tabelle entsprechend filtern. Die
+Filterungsmöglichkeiten sind überaus komplex und umfassen alle Kombinationen der vorhandenen Attribute.
+
+Bei der Eingabe bzw. Auswahl der Attribute ist Ihnen das praktische Drop-Down Menü behilflich, welches sich aufklappt,
+sobald Sie einen Buchstaben in das entsprechende Feld eingeben.
+
+Diese Funktion ermöglicht es Ihnen auch die Tabelle für die Druckansicht und den CSV-Export zu filtern und eine Vielzahl
+unterschiedlicher Dokumente von verschiedensten Untergruppen Ihrer Sammlung zu erstellen und exportieren.
+
+### Tabellen Aktionen
+
+Die folgenden Buttons finden Sie in der linken oberen Ecke der Individuentabellenseite:
+
+**CSV-Export**: Durch einen Klick dieses Buttons erstellt BotGard für Sie eine CSV-Datei, welche alle Daten Ihrer
+Auswahl enthält. Die entstandene Datei wird automatisch von Ihrem Browser heruntergeladen und kann wiederum von allen
+gängigen Tabellenverarbeitungsprogrammen gelesen werden.
+
+**Druckansicht**: Dieser Button ertellt eine Druckansicht Ihrer Auswahl.
+
+**Individuum hinzufügen**: hier kann von der Tabelle aus ein neues Individuum angelegt werden.
+
+**Tabelle bearbeiten**: Durch Klicken dieses Buttons gelangen Sie zu einer neuen Seite, in der Sie auswählen können,
+welche Attribute in der Tabelle angezeigt werden sollen.
+
+![Individuen Tabelle bearbeiten](./images/image2018-6-30_14-56-56.png "Individuen Tabelle bearbeiten")
+
+Für die Spalten der Tabelle stehen jedem Nutzer zahlreiche Möglichkeiten offen, wobei die Einstellung, welche Attribute
+und Aktionsbuttons in der Tabelle angezeigt werden für jeden Nutzer einzeln gespeichert werden. So kann die Tabelle je
+nach Forschungsinteresse beziehungsweise Tätigkeitsfeld angepasst werden. Durch Klicken des grauen Kästchens neben den
+Attributen werden die Spalten der Tabelle ausgewählt. Auf der linken Seiten können Sie durch drag and drop die
+Reihenfolge der Spalten festlegen. Wenn Sie mit dem Bearbeiten der Tabelle fertig sind, können Sie die Einstellungen
+speichern oder verwerfen, indem Sie in der linken oberen Ecke auf den entsprechenden Button klicken.
+
+### Attribute der Individuentabelle
+
+Folgende Optionen für Attribute und Aktionsbuttons, die in der Tabelle angezeigt werden können, stehen zur Verfügung:
+
+**Gartenverwaltung**
+
+- Abteilungen
+- Akzessionsnummer
+- Aussaatnummer
+- Bestellnummer
+- Eingangsdatum
+- Eingangsform
+- Name
+- Reviere
+- Samen im Lager
+- Samen vorhanden
+- Sameneingangsdatum
+
+**Einordnung**
+
+- Art
+- Erhalten als Art
+- Familie
+- Gattung
+- IPEN
+- Nomenklatur geprüft
+- Pflanze bestimmt von
+
+**Herkunftsinformationen**
+
+- Fundort - Land
+- Fundort - detailliert
+- Gefährdung
+- Herkunftscode
+- Quelle
+- Sammeldatum
+- Sammelnummer
+- Sammlername
+- Verbreitung
+- Verbreitung detailliert
+
+**Eigenheiten**
+
+- Bemerkungen
+- Bild (werden in der Tabelle als Thumbnails angezeigt)
+- Geschlecht
+- Lebend
+
+**Aktionsbuttons**
+
+- Anzeigen
+- Etikett erstellen
+- Löschen
+
+## Individuen anzeigen/bearbeiten
+
+Wenn Sie in der Individuentabelle auf "Anzeigen" klicken, gelangen Sie zur entsprechenden Übersichtsseite.
+
+Hier können Sie alle Attribute des Individuums einsehen und bei Bedarf ändern.
+
+Ganz unten und oben auf der Seite finden Sie Buttons, um auszuwählen, ob Sie das Individuum speichern und daraufhin ein
+weiteres Individuum hinzufügen wollen, oder speichern und anschließend weiter bearbeiten wollen oder einfach nur
+speichern und zur Individuentabelle weitergeleitet werden wollen.
+
+Daten können entweder direkt eingetragen oder durch den Kalenderbutton ausgewählt werden.
+
+Sie können einem Individuum beliebig viele Anpflanzungen in unterschiedlichen Abteilungen zuweisen. Dabei können Sie das
+Aussaatdatum, das Anpflanzdatum und auch das eventuelle Todesdatum vermerken. Sie können eine Anpflanzung aber auch
+löschen.
+
+Sie können beliebig viele Bilder eines Individuums hochladen, Botgard unterstützt alle gängigen Bildformate.
+
+### Bearbeitungsgeschichte eines Individuums
+
+Wenn Sie ein Individuum bearbeiten können Sie rechts oben auf Geschichte klicken, wird Ihnen eine Übersicht der
+Bearbeitungsaktionen durch die verschiedenen Nutzer des Individuums angezeigt. Dabei die Versionsgeschichte des
+Individuums automatisch erstellt.
+
+![Individuum Bearbeitungshistorie](./images/image2018-6-8_10-12-13.png "Individuen Bearbeitungshistorie")
+
+### Etiketten erstellen
+
+Von der Individuentabelle aus, können Sie Etiketten für die Individuen erstellen, indem Sie in der "Etikett erstellen"
+Spalte das gewünschte Etikettenformat auswählen.
+
+Die zur Verfügung stehenden Etikettenvorlagen können [konfiguriert werden](#Etiketten).
+
+Nachdem Sie eine Etikettart auswählt haben, wird eine PDF des Etiketts im Download-Ordner Ihres Browsers gespeichert.
+Wenn Sie keinen Standard Download Ordner in Ihrem Browser festgelegt haben, wird Ihr Browser Sie auffordern, einen
+Ordner zum Speichern zu bestimmen.
+
+### Individuen löschen
+
+Sie können ein Individuum löschen, indem sie auf den entsprechenden "Löschen" Button in der Individuen klicken.
+
+Sie können auch mehrere Individuen zum Löschen auswählen, indem Sie am linken Rand der Tabelle bei den entsprechenden
+Individuen ein Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Individuen löschen" auswählen
+und anschließend auf "Ausführen" klicken.
+
+# Etiketten
+
+Die Etiketten können an verschiedenen Stellen benutzt werden, z.B. in der Individuen Administration, für Tickets und zum
+Ausdrucken eines Versandetiketts.
+
+Momentan werden als Vorlagen SVG-Dateien benutzt und PDF-Dateien ausgegeben. Die Vorlagen können z.B. in inkscape
+erstellt werden.
+
+## Etikettschablonen erstellen/bearbeiten
+
+Vom Hauptmenü aus, können Sie unter dem Unterpunkt Etiketten eigene Etiketten hochladen, indem Sie auf "Hinzufügen"
+klicken. Wenn Sie auf "Bearbeiten" kicken, können Sie vorhandene Etikettschablonen bearbeiten.
+
+### Etikett hinzufügen
+
+Die **Identifikation** des Etiketts wird nicht öffentlich angezeigt und dient intern dazu, Lasergravurtickets zu einer
+Etikettvorlage zuzuordnen. Die Bezeichnung muß aus technischen Gründen nur aus alphanumerischen Zeichen und dem
+Unterstrich ('_') bestehen, Leerzeichen sind zu vermeiden.
+
+Der **Anzeigename** wird in der Etikettenübersicht angezeigt und kann auch Leerzeichen enthalten. Dies ist der Name, den
+Anwender sehen und auswählen können.
+
+Der **Etikettentyp** legt fest, ob eine Etikettenvorlage für ein **Individuum** oder für die **Adresse** eines Gartens
+angelegt werden soll.
+
+Um eine Vorlage hochzuladen, wählen Sie bitte **Datei auswählen** (oder **Choose File**), wählen Sie die lokale Datei im
+Dialog aus und bestätigen Sie sie. Beim Klick auf "**SVG-Datei laden**", wird die SVG-Datei in den Code-Editor
+übernommen.
+
+Nach einem Klick auf "**Sichern und weiter bearbeiten**", ist die Vorlage gespeichert und es wird am unterem
+Bildschirmrand eine Vorschau mit einem zufälligen Individuum oder einer Adresse angzeigt.
+
+![Etiketten bearbeiten Dialog](./images/image2018-9-6_10-26-36.png "Etiketten bearbeiten Dialog")
+
+### Vorlagensyntax
+
+Die SVG-Vorlagen können in Textfeldern
+die [Django Template Syntax](https://docs.djangoproject.com/en/4.0/topics/templates/) verwenden. Das Individuum oder die
+Adresse, für die ein Etikett erstellt werden soll verbirgt sich hinter dem Namen `{{ obj }}`. Den Text spezifischer
+Felder erhält man mit
+`{{ obj.feldname }}`.
+
+
+Ein Übersicht über die möglichen Felder folgt in Kürze...
+
