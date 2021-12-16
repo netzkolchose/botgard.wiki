@@ -670,6 +670,249 @@ Sie können auch mehrere Abteilungen zum Löschen auswählen, indem Sie am linke
 Spalten ein Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Abteilungen löschen" auswählen
 und ausführen.
 
+# Samenverwaltung
+
+## Die Samentabelle
+
+Sie gelangen zur Samentabelle, indem Sie im Hauptmenü-Unterpunkt "Individuen und Standorte" auf "Samen" klicken. Die
+Tabelle ist auch vom Shortcut-Menü erreichbar.
+
+Sie können von hier aus durch Klicken auf "Hinzufügen" oder "Bearbeiten" der Datenbank neue Samen hinzufügen
+beziehungsweise vorhandene Samen bearbeiten.
+
+Durch Eingabe von Werten kann die Tabelle beliebig gefiltet werden.
+
+**CSV-Export:**
+durch Klicken auf den CSV-Export Button wird eine CSV-Datei der aktuellen Tabellenansicht erstellt und als Download im
+Browser bereitgestellt
+
+**Druckansicht:**
+erstellt eine Druckansicht der aktuellen Tabellenansicht
+
+**Tabelle bearbeiten**:
+hier können Sie die Attribute festlegen, welche in der Tabelle als Spalten angezeigt werden
+
+**Samen hinzufügen**:
+hier kann von der Tabelle aus ein neuer Samen zur Datenbank hinzugefügt werden
+
+### Attribute der Samentabelle
+
+Folgende Attribute stehen für die Samentabelle zur Verfügung:
+
+**Verwaltung**
+
+- Akzessionsnummer
+- Anzeigen
+- Aussatnummer
+- Bestellnummer
+- Eingangsdatum
+- Eingangsform
+- Sameneingangsdatum
+- Samen vorhanden
+- Samen im Lager
+- Zu letztem Samenkatalog hinzufügn
+- Lebend
+- Outplantings_generated (warning)
+- Erhalten als Art
+- IPEN
+- Nomenklatur geprüft
+- Name
+- Pflanze bestimmt von
+- Familie
+- Gattung
+
+**Herkunft**
+
+- Eingangsform
+- Herkunftscode
+- Quelle
+- Sammlername
+- Sammeldatum
+- Sammelnummer
+- Verbreitung
+- Verbreitung detailiert
+
+**Weiteres**
+
+- Etikett
+- Geschlecht
+- Bemerkungen
+
+## Samen anzeigen
+
+Wenn Sie in de Samentabelle auf "**Samen anzeigen**" klicken, können Sie die Daten zum Samenbestand der entsprechenden
+Individuen ändern.
+
+## Samen vorhanden/Samen im Lager
+
+Sie können von der Samentabelle aus durch Anklicken der entsprechenden Kästchen, den Bestand von Samen der Arten
+aktualisieren. Sie können das Ergebnis speichern, indem Sie auf den Button "**Speichern**" in der rechten unteren Ecke
+klicken.
+
+![Samen vorhanden/Samen im Lager Tabellenspalten](./images/image2018-8-7_14-28-39.png "Samen vorhanden/Samen im Lager Tabellenspalten")
+
+## Samenetiketten drucken
+
+Wenn Sie in der Samentabelle in der entsprechenden Reihe auf "Etikett" klicken, wird ein Etikett für den entsprechenden
+Samen als PDF von Ihrem Browser herunergeladen.
+
+# Der Samenkatalog
+
+![Samenkatalog Symbol](./images/image2018-8-19_12-34-57.png "Samenkatalog Symbol")
+
+Sie gelangen zur Übersicht der Samenkataloge, indem Sie im Hauptmenü auf "Samenkataloge" oder im Shortcut Menü auf das "
+Kataloge"-Symbol klicken.
+
+Vom Hauptmenü aus können Sie auch neue Samenkataloge hinzufügen und bestehende bearbeiten.
+
+## Samenkatalog hinzufügen
+
+Um einen neuen Samenkatalog zu erstellen müssen Sie zunächst das Erstellungsdatum angeben und bis zu welchem Datum der
+Samenkatalog gültig sein soll.
+
+Die Benennung des erstellten Kataloges geschieht automatisch. Sämtliche Kataloge werden fortlaufend durchnummeriert und
+weiterhin durch das Erstellungsdatum benannt.
+
+Nun können Sie eine Urheberrechtsanmerkung und allgemeine Anmerkungen hinterlassen, wobei vom Inputfeld LaTeX-Syntax
+akzeptiert wird. Dasselbe gilt auch für den Einleitungstext.
+
+Wenn Sie nun auf "**Speichern**" klicken, werden Sie zur Übersicht der Samenkataloge weitergeleitet.
+
+## Samenkatalog finalisieren/duplizieren
+
+Wenn Sie mit dem Hinzufügen von Samen zu einem Katalog fertig sind, können Sie den Katalog finalisieren und duplizieren.
+
+Hierzu wählen sie den entsprechenden Katalog aus der Übersichtsseite aus und klicken ganz unten auf der Seite auf die
+entsprechenden Buttons.
+
+Beim Finalisieren wird der Samenkatalog erzeugt und steht Ihnen zum Download bereit. Nachdem ein Katalog finalisiert
+wurde, kann er nicht mehr bearbeitet werden.
+
+Wenn Sie einen Katalog duplizieren, wird eine Kopie erstellt, die Sie anschließend weiter bearbeiten können.
+
+## Samen zum aktuellen Katalog hinzufügen
+
+Sie können von der Samentabelle aus Samen zum zuletzt erstellten Samenkatalog hinzufügen.
+
+## Samenkataloge löschen
+
+Sie können mehrere Samenkataloge auf einmal löschen, wenn Sie die Löschen Aktion auswählen und die entsprechenden
+Kataloge durch Klicken der Kästchen markieren.
+
+# Kontaktverwaltung Botanischer Gärten
+
+Sie gelangen zur Konakverwaltung, indem Sie entweder im Hauptmenü auf "Botanische Gärten" oder im Shortcut-Menü auf
+das "Gärten"-Symbol klicken.
+
+## Die Gärtentabelle
+
+Wenn Sie Werte in den obersten Zeilen der Spalten Tabelle eingeben, können Sie diese entsprechend filtern. Die
+Filterungsmöglichkeiten umfassen alle möglichen Kombinationen der Attribute. Zusätzlich bietet Ihnen das Suchfeld über
+der Tabelle, die Möglicheit einer Volltextsuche über alle Attribute.
+
+**CSV-Export**:
+durch Klicken auf den CSV-Export Button wird eine CSV-Datei der aktuellen Tabellenansicht erstellt und als Download im
+Browser bereitgestellt
+
+**Druckansicht**:
+erstellt eine Druckansicht der aktuellen Tabellenansicht
+
+**Botanischen Garten hinzufügen**:
+hier kann ein neuer Botanischer Garten hinzugefügt werden
+
+**Tabelle bearbeiten**:
+hier können Sie die Attribute festlegen, welche in der Tabelle als Spalten angezeigt werden
+
+## Adressetiket drucken
+
+Wenn Sie in der Tabelle auf Etikett klicken, wird von Ihrem Browser ein Versandetikett des entsprechenden Gartens
+heruntergeladen.
+
+## Botanischen Garten anzeigen/ändern
+
+Wenn Sie in der Tabelle auf "Anzeigen" klicken, können Sie den botanischen Garten bearbeiten, also die Kontaktdaten, das
+IPEN-Kürzel und die Gartennummer ändern.
+
+Wenn Sie auf "Geschichte" in der rechten oberen Ecke klicken, wird die Bearbeitungsgeschichte des Gartens angezeigt.
+
+## Botanischen Garten hinzufügen
+
+In der rechten oberen Ecke der Seite der Gärtentabelle finden Sie einen Button, durch den Sie der Datenbank einen neuen
+Garten hinzufügen können.
+
+Sie können dies auch tun, indem Sie im Hautmenu auf "Hinzufügen" klicken.
+
+Beim Hinzufügen eines neuen Gartens wird automatisch eine Gartennummer vergeben.
+
+## Gärten löschen
+
+Sie können einen einzelnen Garten löschen, indem sie auf den entsprechenden "Löschen" Button in der Tabelle klicken.
+
+Sie können auch mehrere Gärten zum Löschen auswählen, indem Sie am linken Rand der Tabelle in den entsprechenden Spalten
+ein Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Gärten löschen" auswählen und ausführen.
+
+# Tickets
+
+Tickets dienen der Vereinfachung der Arbeitsorganisation in botanischen Gärten.
+
+BotGard unterscheidet zwei verschiedene Tickettypen:
+
+- Einfache Tickets
+- Lasergravurtickets
+
+## Einfache Tickets
+
+Einfache Tickets dienen der allgemeinen Aufgabenverteilung der Mitarbeiter des botanischen Gartens. Sie verfügen über
+einen Titel und ein Textfeld zur Beschreibung des Inhalts. Weiterhin wird bei der Erstellung ein Fälligkeitsdatum und
+der Empfänger des Tickets festgelegt.
+
+### Tabelle einfacher Tickets
+
+Wenn Sie vom Hauptmenü aus auf "**Einfache Tickets**" klicken werden Sie zur Übersichtsseite einfacher Tickets
+weitergeleitet. Hier können Sie alle in der Datenbank gespeicherten Tickets einsehen.
+
+Durch Klicken auf die entsprechenden Spaltentitel können Sie die Tickets entweder nach Erstellungsdatum oder dem
+Fälligkeitsdatum ordnen.
+
+### Tickets bearbeiten
+
+Wenn Sie in der Tabelle auf ein Ticket klicken, können Sie es bearbeiten.
+
+### Ticketstatus
+
+Ein Ticket durchläuft verschiedene Status, zur Änderung des Status ist eine Aktion der jeweiligen Nutzer nötig:
+
+- Neu
+    - prüfen
+- in Bearbeitung
+    - schließen
+- abgeschlossen
+
+Beachten Sie hierbei bitte die Rechteadministration!
+
+Wenn Sie in der Tickettabelle in der Spalte "Nächster Schritt" klicken, können Sie den Bearbeitungsstatus des Tickets
+anpassen.
+
+## Lasergravurtickets
+
+Lasergravurtickets sind Aufträgen zum Erstellen von Lasergravuretiketten. Zusätzlich zu den Attributen eines einfachen
+Tickets, werden hier auch die zu etikettierenden Individuen ausgewählt. Dies geschieht über ein Suchfeld, welches die
+Eingabe vereinfacht. Außerdem können Sie für jedes Ticket den Etikettentyp festlegen.
+
+### Nomenklatur prüfen
+
+Beim Prüfen eines Lasergravurtickets, werden Sie aufgefordert Individuen mit ungeprüfter Nomenklatur zu prüfen, dies
+können Sie tun, indem Sie auf den Link "**öffnen und prüfen**" klicken.
+
+Anschließend werden Sie zur "**Art bearbeiten**" Übersicht weitergeleitet.
+
+Hier müssen Sie nach der Prüfung, neben "**Nomenklatur geprüft**" "**Ja**" auswählen und anschließend speichern.
+
+### Etiketten erstellen
+
+Nun können Sie die Etiketten erstellen und anschließend das Ticket als abgearbeitet markieren. Die Etiketten werden nach
+der Erstellung von Ihrem Browser heruntergeladen.
+
 # Etiketten
 
 Die Etiketten können an verschiedenen Stellen benutzt werden, z.B. in der Individuen Administration, für Tickets und zum
