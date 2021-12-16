@@ -9,7 +9,7 @@ Hier finden Sie auch eine Übersicht der zuletzt getätigten Aktionen.
 
 ## Spracheinstellung und eingeloggter Nutzer
 
-In der linken oberen Ecke können Sie durch Klicken auf ihren Benutzernamen ein Drop-Down Menü aktivieren, wo Sie sich
+In der rechten oberen Ecke können Sie durch Klicken auf ihren Benutzernamen ein Drop-Down Menü aktivieren, wo Sie sich
 abmelden, Ihr Passwort ändern und eine Übersicht über die Aktivitäten in der Datenbank aufrufen können.
 
 Links neben dem Benutznamen haben Sie die Möglichkeit die Sprache umzustellen.
@@ -186,7 +186,7 @@ Folgende Optionen für Attribute, die in der Tabelle angezeigt werden können, s
 
 ### Tabellen - Aktionen
 
-Die folgenden Buttons finden Sie in der linken oberen Ecke der Artentabellenseite:
+Die folgenden Buttons finden Sie in der rechten oberen Ecke der Artentabellenseite:
 
 #### CSV-Export
 
@@ -385,7 +385,7 @@ unterschiedlicher Dokumente von verschiedensten Untergruppen Ihrer Sammlung zu e
 
 ### Tabellen Aktionen
 
-Die folgenden Buttons finden Sie in der linken oberen Ecke der Individuentabellenseite:
+Die folgenden Buttons finden Sie in der rechten oberen Ecke der Individuentabellenseite:
 
 **CSV-Export**: Durch einen Klick dieses Buttons erstellt BotGard für Sie eine CSV-Datei, welche alle Daten Ihrer
 Auswahl enthält. Die entstandene Datei wird automatisch von Ihrem Browser heruntergeladen und kann wiederum von allen
@@ -405,7 +405,7 @@ und Aktionsbuttons in der Tabelle angezeigt werden für jeden Nutzer einzeln ges
 nach Forschungsinteresse beziehungsweise Tätigkeitsfeld angepasst werden. Durch Klicken des grauen Kästchens neben den
 Attributen werden die Spalten der Tabelle ausgewählt. Auf der linken Seiten können Sie durch drag and drop die
 Reihenfolge der Spalten festlegen. Wenn Sie mit dem Bearbeiten der Tabelle fertig sind, können Sie die Einstellungen
-speichern oder verwerfen, indem Sie in der linken oberen Ecke auf den entsprechenden Button klicken.
+speichern oder verwerfen, indem Sie in der rechten oberen Ecke auf den entsprechenden Button klicken.
 
 ### Attribute der Individuentabelle
 
@@ -559,7 +559,7 @@ hier können Sie die Attribute festlegen, welche in der Tabelle als Spalten ange
 
 Wenn Sie in der Tabelle auf "Anzeigen" klicken, können Sie das Revier bearbeiten, also den Code oder den Namen ändern.
 
-Wenn Sie auf "Geschichte" in der linken oberen Ecke klicken, wird die Bearbeitungsgeschichte des Reviers angezeigt.
+Wenn Sie auf "Geschichte" in der rechten oberen Ecke klicken, wird die Bearbeitungsgeschichte des Reviers angezeigt.
 
 Außerdem erhalten Sie eine statistische Übersicht über die Pflanzungen im jeweiligen Revier.
 
@@ -571,7 +571,7 @@ können Sie durch drag and drop die Reihenfolge der Spalten festlegen.
 Die Auswahl und Reihenfolge der Spalten können von jedem Nutzer individuell angepasst und gespeichert werden.
 
 Wenn Sie mit dem Bearbeiten der Tabelle fertig sind können Sie die Einstellungen speichern oder verwerfen, indem Sie in
-der linken oberen Ecke auf den entsprechenden Button klicken.
+der rechten oberen Ecke auf den entsprechenden Button klicken.
 
 Die Attribute, die mit einer Raute (#) gekennzeichnet sind referieren auf autogenerierte Werte. So werden beispielsweise
 die Arten, Gattungen, und Individuen von denen es Anpflanzungen im jeweiligen Revier gibt, automatisch gezählt.
@@ -591,7 +591,7 @@ Akzessionsnummer dieselbe ist.
 Wenn Sie auf eine der Anpflanzungen klicken, können Sie das entsprechende Individuum bearbeiten, also zum Beispiel
 verzeichnen, wenn eine neue Anpflanzung zu einer Abteilung hinzugefügt wird.
 
-Wenn Sie in der linken oberen Ecke auf "CSV-Export" klicken, wird eine CSV-Datei zum Download im Browser zur Verfügung
+Wenn Sie in der rechten oberen Ecke auf "CSV-Export" klicken, wird eine CSV-Datei zum Download im Browser zur Verfügung
 gestellt.
 
 ### Revier löschen
@@ -629,7 +629,7 @@ werden sollen. Auf der linken Seiten können Sie durch drag and drop die Reihenf
 Die Auswahl und Reihenfolge der Spalten können von jedem Nutzer individuell angepasst und gespeichert werden.
 
 Wenn Sie mit dem Bearbeiten der Tabelle fertig sind, können Sie die Einstellungen speichern oder verwerfen, indem Sie in
-der linken oberen Ecke auf den entsprechenden Button klicken.
+der rechten oberen Ecke auf den entsprechenden Button klicken.
 
 Die Attribute, die mit einer Raute (#) gekennzeichnet sind, referieren auf autogenerierte Werte. So werden beispielsweie
 die Arten, Gattungen, und Individuen von denen es Anpflanzungen in der jeweiligen Abteilung gibt, automatisch gezählt.
@@ -658,7 +658,7 @@ die Akzessionsnummer dieselbe ist
 Wenn Sie auf eine der Anpflanzungen klicken, können Sie das entsprechende Individuum bearbeiten, also zum Beispiel
 verzeichnen, wenn eine neue Anpflanzung zu einer Abteilung hinzugefügt wird.
 
-Wenn Sie in der linken oberen Ecke auf "CSV-Export" klicken, wird eine CSV-Datei zum Download im Browser zur Verfügung
+Wenn Sie in der rechten oberen Ecke auf "CSV-Export" klicken, wird eine CSV-Datei zum Download im Browser zur Verfügung
 gestellt.
 
 ### Abteilung löschen
