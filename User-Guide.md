@@ -506,6 +506,170 @@ Sie können auch mehrere Individuen zum Löschen auswählen, indem Sie am linken
 Individuen ein Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Individuen löschen" auswählen
 und anschließend auf "Ausführen" klicken.
 
+# Abteilungen und Reviere
+
+![Abteilungen und Reviere](./images/image2018-6-7_21-17-10-1.png "Abteilungen und Reviere")
+
+Von diesen Menüpunkten aus, können Sie Daten über die Standorte der Individuen in den Oberabteilungen (Reviere) und
+Unterabteilungen (Abteilung) Ihrer Anlage verwalten.
+
+Wenn Sie neben den Untermenüpunkten auf "**Hinzufügen**" klicken, können Sie der Datenbank neue Reviere und Abteilungen
+hinzufügen. Wenn Sie auf "Bearbeiten" klicken, können Sie bereits vorhandene bearbeiten.
+
+## Reviere hinzufügen/bearbeiten
+
+Ein Revier ist die größere Standorteinheit des Gartens, es besteht aus beliebig vielen Abteilungen.
+
+Die Zuordnung von Abteilungen zu Revieren wird auf der Ebene der Abteilungen vorgenommen, daher müssen sie zum Erstellen
+eines neuen Reviers lediglich einen Namen und Code für das neue Revier eingeben.
+
+## Abteilungen hinzufügen/bearbeiten
+
+Um eine Abteilung zur Datenbank hinzuzufügen, müssen Sie die neue Abteilung zunächst einem Revier zuordnen. Das
+Eingabefeld verfügt über eine integrierte Suchfunktion. Sobald Sie mit der Eingabe beginnen, werden Ihnen per Drop Down
+Vorschläge für das Ausfüllen angezeigt.
+
+Sie können auch eine neue Revierinstanz erzeugen, indem Sie auf das "+"-Symbol neben dem Revierauswahlfeld klicken.
+
+Anschließend sollten Sie der Abteilung noch einen Namen und Code zuweisen. Alle Attribute der Abteilung können später
+bearbeitet werden.
+
+## Die Reviertabelle
+
+![Reviertabelle](./images/image2018-7-19_15-26-50.png "Reviertabelle")
+
+Wenn Sie Werte in den obersten Zeilen der Spalten Tabelle auswählen, können Sie diese entsprechend filtern. Die
+Filterungsmöglichkeiten umfassen alle möglichen Kombinationen der Attribute. Zusätzlich bietet Ihnen das Suchfeld über
+der Tabelle, die Möglicheit einer Volltextsuche über alle Attribute.
+
+**CSV-Export:**
+durch Klicken auf den CSV-Export Button wird eine CSV-Datei der aktuellen Tabellenansicht erstellt und als Download im
+Browser bereitgestellt
+
+**Druckansicht:**
+erstellt eine Druckansicht der aktuellen Tabellenansicht
+
+**Revier hinzufügen:**
+hier kann von der Tabelle aus eine neues Revier hinzugefügt werden
+
+**Tabelle bearbeiten:**
+hier können Sie die Attribute festlegen, welche in der Tabelle als Spalten angezeigt werden
+
+### Revier anzeigen/Revier ändern
+
+Wenn Sie in der Tabelle auf "Anzeigen" klicken, können Sie das Revier bearbeiten, also den Code oder den Namen ändern.
+
+Wenn Sie auf "Geschichte" in der linken oberen Ecke klicken, wird die Bearbeitungsgeschichte des Reviers angezeigt.
+
+Außerdem erhalten Sie eine statistische Übersicht über die Pflanzungen im jeweiligen Revier.
+
+### Attribute der Reviertabelle/Reviertabelle ändern
+
+Durch Klicken des grauen Kästchens neben den Attributen werden die Spalten der Tabelle ausgewählt. Auf der linken Seiten
+können Sie durch drag and drop die Reihenfolge der Spalten festlegen.
+
+Die Auswahl und Reihenfolge der Spalten können von jedem Nutzer individuell angepasst und gespeichert werden.
+
+Wenn Sie mit dem Bearbeiten der Tabelle fertig sind können Sie die Einstellungen speichern oder verwerfen, indem Sie in
+der linken oberen Ecke auf den entsprechenden Button klicken.
+
+Die Attribute, die mit einer Raute (#) gekennzeichnet sind referieren auf autogenerierte Werte. So werden beispielsweise
+die Arten, Gattungen, und Individuen von denen es Anpflanzungen im jeweiligen Revier gibt, automatisch gezählt.
+
+### Revierliste erstellen
+
+Wenn Sie in der Abteilungstabelle auf "Liste erstellen" klicken, wird eine aktuelle Bestandsliste des entsprechenden
+Reviers im Browser geöffnet.
+
+![beispielhafte Revierliste](./images/image2018-7-20_14-56-17.png "beispielhafte Revierliste")
+
+In der ersten Spalte sehen Sie den Code des Reviers, daneben finden Sie die Akzessionsnummer des Individuums. Hier
+werden alle Anpflanzungen in dem jeweiligen Revier mit ihrem Anpflanzungsdatum aufgelistet. Die Liste ist alphabetisch
+geordnet, wenn es von einem Individuum in dem Revier mehrere Auspflanzungen gibt, ist dies daran zu erkennen, dass die
+Akzessionsnummer dieselbe ist.
+
+Wenn Sie auf eine der Anpflanzungen klicken, können Sie das entsprechende Individuum bearbeiten, also zum Beispiel
+verzeichnen, wenn eine neue Anpflanzung zu einer Abteilung hinzugefügt wird.
+
+Wenn Sie in der linken oberen Ecke auf "CSV-Export" klicken, wird eine CSV-Datei zum Download im Browser zur Verfügung
+gestellt.
+
+### Revier löschen
+
+Sie können ein einzelnes Revier löschen, indem sie auf den entsprechenden "Löschen" Button in der Reviertabelle klicken.
+
+Sie können auch mehrere Reviere zum Löschen auswählen, indem Sie am linken Rand der Tabelle in den entsprechenden
+Spalten ein Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Reviere löschen" auswählen und
+ausführen.
+
+## Die Abteilungstabelle
+
+Wenn Sie Werte in den obersten Zeilen der Spalten Tabelle auswählen, können Sie diese entsprechend filtern. Die
+Filterungsmöglichkeiten umfassen alle möglichen Kombinationen der Attribute. Zusätzlich bietet Ihnen das Suchfeld über
+der Tabelle, die Möglicheit einer Volltextsuche über alle Werte.
+
+**CSV-Export:**
+durch Klicken auf den CSV-Export Button wird eine CSV-Datei der aktuellen Tabellenansicht erstellt und als Download im
+Browser bereitgestellt
+
+**Druckansicht:**
+erstellt eine Druckansicht der aktuellen Tabellenansicht
+
+**Tabelle bearbeiten:**
+hier können Sie die Attribute festlegen, welche in der Tabelle als Spalten angezeigt werden
+
+**Abteilung hinzufügen:**
+hier kann von der Tabelle aus eine neue Abteilung hinzugefügt werden
+
+### Attribute der Abteilungstabelle/Tabelle bearbeiten
+
+Durch Klicken des grauen Kästchens neben den Attributen werden die Spalten ausgewählt, die in der Tabelle angezeigt
+werden sollen. Auf der linken Seiten können Sie durch drag and drop die Reihenfolge der Spalten festlegen.
+
+Die Auswahl und Reihenfolge der Spalten können von jedem Nutzer individuell angepasst und gespeichert werden.
+
+Wenn Sie mit dem Bearbeiten der Tabelle fertig sind, können Sie die Einstellungen speichern oder verwerfen, indem Sie in
+der linken oberen Ecke auf den entsprechenden Button klicken.
+
+Die Attribute, die mit einer Raute (#) gekennzeichnet sind, referieren auf autogenerierte Werte. So werden beispielsweie
+die Arten, Gattungen, und Individuen von denen es Anpflanzungen in der jeweiligen Abteilung gibt, automatisch gezählt.
+
+### Abteilung anzeigen/ändern
+
+Wenn Sie in der Tabelle auf "Anzeigen" klicken, können Sie die Abteilung ändern, also die Abteilung einem anderen Revier
+zuweisen, den Code oder Namen ändern.
+
+Wenn Sie auf "Geschichte" in der rechten oberen Ecke klicken, wird die Bearbeitungsgeschichte der Abteilung angezeigt.
+
+Außerdem erhalten Sie eine statistische Übersicht über die Pflanzungen in der jeweiligen Abteilung.
+
+### Abteilungsliste erstellen
+
+Wenn Sie in der Abteilungstabelle auf "Liste erstellen" klicken, wird eine aktuelle Bestandsliste der entsprechenden
+Abteilung im Browser geöffnet.
+
+In der ersten Spalte sehen Sie den vollständigen Code der Abteilung, also Reviercode und Abteilungscode kombiniert,
+daneben finden Sie die Akzessionsnummer des Individuums.
+
+Hier werden alle Anpflanzungen in der jeweiligen Abteilung mit ihrem Anpflanzungsdatum, alphabetisch geordnet,
+aufgelistet. Wenn es von einem Individuum in der Abteilung mehrere Anpflanzungen gibt, ist dies daran zu erkennen, dass
+die Akzessionsnummer dieselbe ist
+
+Wenn Sie auf eine der Anpflanzungen klicken, können Sie das entsprechende Individuum bearbeiten, also zum Beispiel
+verzeichnen, wenn eine neue Anpflanzung zu einer Abteilung hinzugefügt wird.
+
+Wenn Sie in der linken oberen Ecke auf "CSV-Export" klicken, wird eine CSV-Datei zum Download im Browser zur Verfügung
+gestellt.
+
+### Abteilung löschen
+
+Sie können eine einzelne Abteilung löschen, indem sie auf den entsprechenden "Löschen" Button in der Abteilungstabelle
+klicken.
+
+Sie können auch mehrere Abteilungen zum Löschen auswählen, indem Sie am linken Rand der Tabelle in den entsprechenden
+Spalten ein Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Abteilungen löschen" auswählen
+und ausführen.
+
 # Etiketten
 
 Die Etiketten können an verschiedenen Stellen benutzt werden, z.B. in der Individuen Administration, für Tickets und zum
@@ -515,6 +679,10 @@ Momentan werden als Vorlagen SVG-Dateien benutzt und PDF-Dateien ausgegeben. Die
 erstellt werden.
 
 ## Etikettschablonen erstellen/bearbeiten
+
+Ein Revier ist die größere Standorteinheit des Gartens, es besteht aus beliebig vielen Abteilungen. Die Zuordnung von
+Abteilungen zu Revieren wird auf der Ebene der Abteilungen vorgenommen, daher müssen sie zum Erstellen eines neuen
+Reviers lediglich einen Namen und Code für das neue Revier eingeben.
 
 Vom Hauptmenü aus, können Sie unter dem Unterpunkt Etiketten eigene Etiketten hochladen, indem Sie auf "Hinzufügen"
 klicken. Wenn Sie auf "Bearbeiten" kicken, können Sie vorhandene Etikettschablonen bearbeiten.
@@ -548,6 +716,4 @@ Adresse, für die ein Etikett erstellt werden soll verbirgt sich hinter dem Name
 Felder erhält man mit
 `{{ obj.feldname }}`.
 
-
-Ein Übersicht über die möglichen Felder folgt in Kürze...
-
+Ein Übersicht über die möglichen Felder finden Sie, wenn sie rechts oben den Knopf "**? Dokumentation**" klicken.
