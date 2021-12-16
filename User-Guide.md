@@ -279,3 +279,77 @@ Sie können auch mehrere Arten auswählen, indem Sie am linken Rand der Tabelle 
 setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Arten löschen" auswählen und ausführen.
 
 ![Spracheinstellung und Nutzerkonto](./images/image2018-3-26_18-18-58.png "User Menü")
+
+## Die Gattungstabelle
+
+Sie gelangen zur Gattungstabelle indem Sie entweder im Shortcut-Menü auf den "Gattungen" Button klicken, oder durch
+Klicken auf "Gattungen" oder "Bearbeiten" in der entsprechenden Reihe im Hauptmenü.
+
+### Die Gattungstabelle filtern
+
+Von der Gattungstabelle aus stehen Ihnen zahlreiche Möglichkeiten zur Verwaltung Ihrer Sammlung zur Verfügung. Wenn Sie
+Werte in den obersten Zeilen der Spalten Tabelle auswählen, können Sie die Gattungstabelle entsprechend filtern. Die
+Filterungsmöglichkeiten umfassen alle möglichen Kombinationen der Attribute. Zusätzlich bietet Ihnen das Suchfeld über
+der Tabelle, die Möglicheit einer Volltextsuche über alle Attribute. Bei der Eingabe bzw. Auswahl der Attribute ist
+Ihnen das praktische Drop-Down Menü behilflich, welches sich aufklappt, sobald Sie einen Buchstaben in das entsprechende
+Feld eingeben. Diese Funktion ermöglicht es Ihnen auch die Tabelle für die Druckansicht und den CSV-Export zu filtern
+und so eine Vielzahl unterschiedlicher Dokumente von verschiedensten Untergruppen Ihrer Sammlung zu erstellen und
+exportieren.
+
+### Gattungstabellen Aktionen
+
+**CSV-Export**: durch Klicken auf den CSV-Export Button, wird eine CSV-Datei der aktuellen Tabellenansicht erstellt und
+als Download im Browser bereitgestellt
+
+**Druckansicht**:
+erstellt eine Druckansicht der aktuellen Tabellenansicht
+
+**Gattung hinzufügen**: hier kann von der Tabelle aus eine neue Gattung hinzugefügt werden
+
+**Tabelle bearbeiten**: hier können Sie die Attribute festlegen, welche in der Tabelle als Spalten angezeigt werden
+
+### Attribute
+
+Folgende Optionen für Attribute, die in der Tabelle angezeigt werden können, stehen zur Verfügung:
+
+**Aktionen**
+
+- Anzeigen
+- Löschen
+
+**Verwaltung**
+
+- Familie
+- Gattung
+- Autor
+- Tribus
+- Subtribus
+- Unterfamilie
+- Ganzer Name (automatisch generiert)
+
+### Gattung hinzufügen/bearbeiten
+
+Vom Hauptmenü aus haben Sie die Möglichkeit direkt Gattungen hinzuzufügen. Sie können dies auch tun, indem Sie im
+rechten oberen Rand der Tabelle auf den Button "Gattung hinzufügen" klicken.
+
+Bei der Eingabe der Attribute ist Ihnen das praktische Drop-Down Menü behilflich, welches sich aufklappt, sobald Sie
+einen Buchstaben in das entsprechende Feld eingeben. Folgende Felder stehen zur Spezifikation einer Art zur Verfügung:
+
+- Familie
+- Unterfamilie
+- Tribus
+- Subtribus
+- Gattung
+- Autor
+
+### Gattung bearbeiten
+
+Durch Klicken auf "Anzeigen" in der Gattungstabelle, können Sie die entsprechende Gattung bearbeiten, dabei benutzen Sie
+das gleiche Interface, wie beim Hinzufügen einer neuen Gattung.
+
+### Gattung löschen
+
+Sie können eine einzelne Gattung löschen, indem sie auf den entsprechenden Löschen Button in der Tabelle klicken.
+
+Sie können auch mehrere Gattungen löschen, indem Sie am linken Rand der Tabelle bei den entsprechenden Gattungen ein
+Häkchen setzen und anschließend über der Tabelle bei "Aktion" "ausgewählte Arten löschen" auswählen und ausführen.
