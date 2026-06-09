@@ -46,19 +46,24 @@ Wenn Sie im Hauptmenu auf "Benutzer" klicken, gelangen Sie zur Benutzerübersich
 
 ## Nutzer hinzufügen und bearbeiten
 
-Wenn Sie einen Benutzer hinzufügen möchten, müssen Sie hier zunächst einen Benutzernamen und ein Passwort zuweisen.
+Wenn Sie einen Benutzer hinzufügen möchten, müssen Sie hier zunächst einen Benutzernamen zuweisen. Das Passwort kann gleich zugewiesen, oder später vom Benutzer selbst gewählt werden (siehe "Passwort-Reset-Link erstellen"). Für den letzten Fall, wählen sie bei "Password-based authentication": Disabled aus.  
 
 Um zur Übersichtsseite für die weiteren Daten und Berechtigungen zu kommen, klicken Sie anschließend auf
 "Sichern und weiter bearbeiten". Wenn Sie dies später erledigen möchten, gehen Sie einfach auf "Sichern". Mit "Sichern
 und neu hinzufügen" können Sie weitere Benutzer ohne Umweg über die Benutzerliste hinzufügen.
 
-![Spracheinstellung und Nutzerkonto](./images/image2018-3-19_15-21-45.png "User Menü")
+<img width="976" height="616" alt="Neuen Benutzer erstellen" src="https://github.com/user-attachments/assets/979d2237-de30-4d27-bbfd-99c732309e9c" />
 
 Wenn Sie beim Anlegen eines neuen Benutzers "Sichern und weiter bearbeiten" ausgewählt haben, kommen Sie zur
-Detailansicht eines Benutzers. Diese Ansicht öfnnet sich auch, wenn Sie in der Benutzerliste auf einen Benutzernamen
+Detailansicht eines Benutzers. Diese Ansicht öffnet sich auch, wenn Sie in der Benutzerliste auf einen Benutzernamen
 klicken. Hier können Sie weitere Daten zu einem Benutzer angeben.
 
 ![Spracheinstellung und Nutzerkonto](./images/image2018-3-19_15-33-19.png "User Menü")
+
+Um die Benutzer selbst ein Passwort wählen zu lassen, klicken Sie nach dem Erstellen des Benutzers auf den "Passwort-Reset-Link erstellen" Button:
+<img width="1010" height="322" alt="Passwort reset link erstellen7" src="https://github.com/user-attachments/assets/07a139a2-d090-49ea-95be-2e1e797ccd7b" />
+
+Dort wird ein Link erstellt, mit dem der Benutzer einmalig sein Passwort setzen kann. Diesen Link können Sie z.B. per eMail an den Benutzer versenden.
 
 ## Nutzerberechtigungen
 
